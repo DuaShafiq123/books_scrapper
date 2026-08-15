@@ -1,0 +1,10 @@
+{
+  "start_time": "2026-08-15T20:33:10.591Z",
+  "duration_ms": 1365,
+  "catalogue_pages_fetched": 3,
+  "detail_pages_attempted": 61,
+  "cache_hits": 3,
+  "valid_records": 60,
+  "invalid_records": 1,
+  "failed_pages": 1
+}
